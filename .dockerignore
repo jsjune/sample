@@ -1,0 +1,11 @@
+.git
+.gradle
+.idea
+build
+!build/
+build/*
+!build/libs/
+!build/libs/*.jar
+out
+*.iml
+HELP.md
